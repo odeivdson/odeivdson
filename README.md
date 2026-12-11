@@ -39,4 +39,3 @@ Currently acting as **Tech Lead & Software Architect at Banco Bmg**, leading a m
 ### Connect
 
 - **LinkedIn:** [linkedin.com/in/odeivdson](https://www.linkedin.com/in/odeivdson/)
-- **Email:** [odeivdson@gmail.com](mailto:odeivdson@gmail.com)
