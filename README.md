@@ -32,6 +32,7 @@ Currently acting as **Tech Lead & Software Architect at Banco Bmg**, leading a m
 | [`aws-k8s-platform-blueprint`](https://github.com/odeivdson/aws-k8s-platform-blueprint) | Multi-AZ VPC, EKS/Kind, IRSA, S3 Lifecycle & Observability | `Terraform` · `Kubernetes` · `OTel` · `Prometheus` · `Grafana` | ✅ Ready |
 | [`ai-adr-reviewer`](https://github.com/odeivdson/ai-adr-reviewer) | AI-Augmented Architecture Governance CLI & GitHub Action | `Python` · `GitHub Actions` · `LLM` · `FinOps` | ✅ Ready |
 | [`federated-ai-workspace`](https://github.com/odeivdson/federated-ai-workspace) | Federated Multi-Repo Context & Memory Blueprint for AI Agents | `AGENTS.md` · `PowerShell` · `Bash` · `Mermaid` | ✅ Ready |
+| [`federated-ai-skills`](https://github.com/odeivdson/federated-ai-skills) | Domain-Agnostic AI Skills & Agents Catalog with Context-Contract Validation | `Markdown` · `JSON Schema` · `Python` · `CI/CD` | ✅ Ready |
 
 *(Currently preparing for **AWS Certified Solutions Architect – Associate (SAA-C03)** and pursuing a Post-grad in Data Science, Software Architecture & Cybersecurity at PUCPR.)*
 
