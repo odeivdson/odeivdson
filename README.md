@@ -31,6 +31,7 @@ Currently acting as **Tech Lead & Software Architect at Banco Bmg**, leading a m
 | [`resilient-payment-saga-aws`](https://github.com/odeivdson/resilient-payment-saga-aws) | Distributed Systems, Transactional Outbox, Idempotency & DLQ on AWS | `.NET 10` · `Go` · `PostgreSQL` · `SNS/SQS` · `Terraform` | ✅ Ready |
 | [`aws-k8s-platform-blueprint`](https://github.com/odeivdson/aws-k8s-platform-blueprint) | Multi-AZ VPC, EKS/Kind, IRSA, S3 Lifecycle & Observability | `Terraform` · `Kubernetes` · `OTel` · `Prometheus` · `Grafana` | ✅ Ready |
 | [`ai-adr-reviewer`](https://github.com/odeivdson/ai-adr-reviewer) | AI-Augmented Architecture Governance CLI & GitHub Action | `Python` · `GitHub Actions` · `LLM` · `FinOps` | ✅ Ready |
+| [`federated-ai-workspace`](https://github.com/odeivdson/federated-ai-workspace) | Federated Multi-Repo Context & Memory Blueprint for AI Agents | `AGENTS.md` · `PowerShell` · `Bash` · `Mermaid` | ✅ Ready |
 
 *(Currently preparing for **AWS Certified Solutions Architect – Associate (SAA-C03)** and pursuing a Post-grad in Data Science, Software Architecture & Cybersecurity at PUCPR.)*
 
