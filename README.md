@@ -17,20 +17,20 @@ Currently acting as **Tech Lead & Software Architect at Banco Bmg**, leading a m
 
 ### Core Stack
 
-- **Languages & Frameworks:** `.NET Core (C#)` · `Node.js / TypeScript` · `Go`
-- **Cloud & Orchestration:** `AWS` · `Microsoft Azure` · `Kubernetes` · `Docker` · `Terraform`
-- **Messaging & Data:** `Apache Kafka` · `RabbitMQ` · `SQL Server` · `MySQL` · `MongoDB` · `Redis`
+- **Languages & Frameworks:** `.NET Core (C#)` · `Go` · `Python` · `Node.js / TypeScript`
+- **Cloud & Orchestration:** `AWS` · `Microsoft Azure` · `Kubernetes (EKS / Kind)` · `Docker` · `Terraform`
+- **Messaging & Data:** `Apache Kafka` · `AWS SNS / SQS` · `RabbitMQ` · `PostgreSQL` · `SQL Server` · `MySQL` · `MongoDB` · `Redis`
 - **Observability & CI/CD:** `Grafana` · `Kibana` · `Prometheus` · `OpenTelemetry` · `Azure DevOps` · `GitHub Actions`
 
 ---
 
 ### Featured Architecture Projects
 
-| Project | Focus | Status |
-| :--- | :--- | :--- |
-| [`resilient-payment-saga-aws`](https://github.com/odeivdson/resilient-payment-saga-aws) | Distributed Systems, Outbox Pattern, Idempotency & DLQ on AWS | 🚧 In Progress |
-| [`aws-k8s-platform-blueprint`](https://github.com/odeivdson/aws-k8s-platform-blueprint) | Multi-AZ Platform Engineering, Terraform & Observability | 🚧 In Progress |
-| [`ai-adr-reviewer`](https://github.com/odeivdson/ai-adr-reviewer) | AI-Augmented Engineering & Architecture Governance | 🚧 In Progress |
+| Project | Focus | Stack | Status |
+| :--- | :--- | :--- | :--- |
+| [`resilient-payment-saga-aws`](https://github.com/odeivdson/resilient-payment-saga-aws) | Distributed Systems, Transactional Outbox, Idempotency & DLQ on AWS | `.NET 10` · `Go` · `PostgreSQL` · `SNS/SQS` · `Terraform` | ✅ Ready |
+| [`aws-k8s-platform-blueprint`](https://github.com/odeivdson/aws-k8s-platform-blueprint) | Multi-AZ VPC, EKS/Kind, IRSA, S3 Lifecycle & Observability | `Terraform` · `Kubernetes` · `OTel` · `Prometheus` · `Grafana` | ✅ Ready |
+| [`ai-adr-reviewer`](https://github.com/odeivdson/ai-adr-reviewer) | AI-Augmented Architecture Governance CLI & GitHub Action | `Python` · `GitHub Actions` · `LLM` · `FinOps` | ✅ Ready |
 
 *(Currently preparing for **AWS Certified Solutions Architect – Associate (SAA-C03)** and pursuing a Post-grad in Data Science, Software Architecture & Cybersecurity at PUCPR.)*
 
