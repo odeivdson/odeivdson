@@ -28,6 +28,7 @@ Currently acting as **Tech Lead & Software Architect at Banco Bmg**, leading a m
 
 | Project | Focus | Stack | Status |
 | :--- | :--- | :--- | :--- |
+| [`upstream-tps-gateway`](https://github.com/odeivdson/upstream-tps-gateway) | Strict Global TPS Control, Dynamic Prioritization, Lock-Free CB & Zero-Alloc YARP Proxy | `.NET 10` · `Redis Lua` · `MongoDB` · `Keycloak` · `NestJS` | ✅ Ready |
 | [`resilient-payment-saga-aws`](https://github.com/odeivdson/resilient-payment-saga-aws) | Distributed Systems, Transactional Outbox, Idempotency & DLQ on AWS | `.NET 10` · `Go` · `PostgreSQL` · `SNS/SQS` · `Terraform` | ✅ Ready |
 | [`aws-k8s-platform-blueprint`](https://github.com/odeivdson/aws-k8s-platform-blueprint) | Multi-AZ VPC, EKS/Kind, IRSA, S3 Lifecycle & Observability | `Terraform` · `Kubernetes` · `OTel` · `Prometheus` · `Grafana` | ✅ Ready |
 | [`ai-adr-reviewer`](https://github.com/odeivdson/ai-adr-reviewer) | AI-Augmented Architecture Governance CLI & GitHub Action | `Python` · `GitHub Actions` · `LLM` · `FinOps` | ✅ Ready |
